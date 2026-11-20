@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bantihun Kassay </title>
+  <style>
+    :root {
+      --bg: #ffffff; --text: #1f2933; --muted: #5f6b7a;
+      --card: #f3f5f8; --accent: #2563eb;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #12161c; --text: #e8ecf1; --muted: #9aa5b4;
+        --card: #1c222b; --accent: #6ea0ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6;
+    }
+    nav { display: flex; gap: 20px; justify-content: center; padding: 16px; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+    section { max-width: 800px; margin: 0 auto; padding: 48px 20px; }
+    .hero { text-align: center; padding-top: 72px; }
+    .hero h1 { font-size: 2.6rem; margin: 0 0 8px; }
+    .hero p { color: var(--muted); font-size: 1.15rem; }
+    .btn {
+      display: inline-block; margin-top: 16px; padding: 12px 24px;
+      background: var(--accent); color: #fff; border-radius: 8px; text-decoration: none;
+    }
+    h2 { border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 4px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .card { background: var(--card); padding: 20px; border-radius: 12px; }
+    .card h3 { margin-top: 0; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+    .skills li { background: var(--card); padding: 6px 14px; border-radius: 20px; }
+    footer { text-align: center; color: var(--muted); padding: 24px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Hi, I’m  Bantihun Kassay</h1>
+    <p> Web Developer or Designer</p>
+    <a class="btn" href="#contact">Contact me</a>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>i am 3rd year computer science in Jinka .</p>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Your skill</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Project one</h3>
+        <p>Short description of what you made.</p>
+      </div>
+      <div class="card">
+        <h3>Project two</h3>
+        <p>Short description of what you made.</p>
+      </div>
+      <div class="card">
+        <h3>Project three</h3>
+        <p>Short description of what you made.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:bantihunkassay363@gmail.com">bantihunkassay363@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 Bantihun Kassay</footer>
+
+</body>
+</html>

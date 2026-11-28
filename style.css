@@ -1,0 +1,296 @@
+/* Basic page style */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6f1;
+  color: #14213d;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #14213d;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  margin: 10px 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin: 0 0 20px;
+  color: #f2b705;
+}
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.hero-text {
+  flex: 1;
+  text-align: left;
+}
+
+.hero-text h3 {
+  color: #f2b705;
+  margin: 0;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+.hero-desc {
+  color: white;
+  max-width: 500px;
+}
+
+/* Buttons */
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #f2b705;
+  color: #14213d;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: white;
+  border: 2px solid #f2b705;
+}
+
+/* Profile photo */
+.photo-frame {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #f2b705;
+  flex-shrink: 0;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transform: scale(1.5);
+  transform-origin: center 25%;
+}
+
+
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .hero-text {
+    text-align: center;
+  }
+}
+/* Menu */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f2b705;
+}
+
+/* Main content */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  padding: 30px 0;
+  border-bottom: 1px solid #d9dccf;
+}
+
+h2 {
+  color: #1f7a4d;
+}
+
+a {
+  color: #1f7a4d;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #55607a;
+}
+/* Cards */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 220px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 4px solid #f2b705;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #14213d;
+}
+/* Project tag */
+.tag {
+  display: inline-block;
+  background-color: #14213d;
+  color: #f2b705;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+header nav {
+  text-align: center;
+  padding: 15px 0 5px;
+}
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+}
+header nav a:hover {
+  color: #f2b705;
+}
+/* ===== Fixes ===== */
+
+/* Header: hero እና nav ከላይ ወደ ታች */
+header {
+  display: block;
+  padding: 40px 20px 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 2.6rem;
+  line-height: 1.2;
+}
+
+header nav {
+  display: block;
+  text-align: center;
+  padding: 25px 0 5px;
+  width: 100%;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+}
+
+header nav a:hover {
+  color: #f2b705;
+}
+
+/* Cards: ሦስት ጎን ለጎን */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-form button {
+  border: none;
+  cursor: pointer;
+  align-self: flex-start;
+}
+.hero {
+  max-width: 1000px;
+}
+/* Social icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.social-icons a {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #f2b705;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f2b705;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: #f2b705;
+  color: #14213d;
+}
+
+.social-icons svg {
+  width: 22px;
+  height: 22px;
+}
